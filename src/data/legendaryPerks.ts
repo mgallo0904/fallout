@@ -1,0 +1,58 @@
+import type { LegendaryPerk } from '@/types';
+
+export const legendaryPerks: LegendaryPerk[] = [
+  {
+    id: 'taking-one-for-the-team',
+    name: 'Taking One for the Team',
+    description: 'Enemies that attack you take increased damage from all sources for a short duration.',
+    maxRank: 4,
+    tags: ['team', 'damage-support', 'tank'],
+    weaponTypes: ['heavy-guns', 'shotgun', 'rifleman', 'commando', 'pistol', 'melee', 'auto-axe'],
+    playstyles: ['team-tank', 'balanced', 'bossing'],
+  },
+  {
+    id: 'funky-duds',
+    name: 'Funky Duds',
+    description: 'Provides significant poison resistance when using matching armor set pieces.',
+    maxRank: 4,
+    tags: ['defense', 'resistance', 'armor-set'],
+    weaponTypes: ['heavy-guns', 'shotgun', 'rifleman', 'commando', 'pistol', 'melee', 'auto-axe'],
+    playstyles: ['survivability', 'balanced'],
+  },
+  {
+    id: 'sizzling-style',
+    name: 'Sizzling Style',
+    description: 'Adds strong fire resistance while wearing a matching armor set.',
+    maxRank: 4,
+    tags: ['defense', 'resistance', 'armor-set'],
+    weaponTypes: ['heavy-guns', 'shotgun', 'rifleman', 'commando', 'pistol', 'melee', 'auto-axe'],
+    playstyles: ['survivability', 'balanced'],
+  },
+  {
+    id: 'electric-absorption',
+    name: 'Electric Absorption',
+    description: 'Energy attacks can recharge fusion core and restore health while in power armor.',
+    maxRank: 4,
+    tags: ['power-armor', 'defense', 'sustain'],
+    weaponTypes: ['heavy-guns'],
+    playstyles: ['power-armor', 'survivability', 'bossing'],
+  },
+  {
+    id: 'ammo-factory',
+    name: 'Ammo Factory',
+    description: 'Greatly increases crafted ammo output for long-term sustain and economy.',
+    maxRank: 4,
+    tags: ['crafting', 'utility', 'economy'],
+    weaponTypes: ['heavy-guns', 'shotgun', 'rifleman', 'commando', 'pistol'],
+    playstyles: ['farming', 'utility', 'balanced'],
+  },
+  {
+    id: 'master-infiltrator',
+    name: 'Master Infiltrator',
+    description: 'Automatically unlocks lockpicking and hacking tiers with reduced friction in utility gameplay.',
+    maxRank: 4,
+    tags: ['utility', 'quality-of-life', 'exploration'],
+    weaponTypes: ['heavy-guns', 'shotgun', 'rifleman', 'commando', 'pistol', 'melee', 'auto-axe'],
+    playstyles: ['utility', 'farming', 'balanced'],
+  },
+];
